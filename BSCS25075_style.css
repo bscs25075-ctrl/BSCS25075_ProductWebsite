@@ -1,0 +1,312 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e3d59;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffcc29;
+    }
+ .img-cont {
+      position: relative; 
+      display: inline-block;
+    }
+    .img-cont-2 {
+      position: relative; 
+      display: inline-block;
+    }
+    .button {
+      position: absolute;
+      top: 85%;    
+      left: 5%;    
+       color: white;
+      font-size: 24px;
+      font-weight: bold;
+      background-color: #333;; 
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+    .button:hover{
+        color: yellow;
+    }
+   
+
+    img {
+      width: 1200px;
+      border-radius: 10px;
+    }
+
+    .img-cont .brand-name {
+      position: absolute;
+      top: 10%;    
+      left: 40%;    
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      background: rgba(0, 0, 0, 0.5); 
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+    .brand-name:hover{
+        color: yellow;
+    }
+
+    section {
+      margin: 2rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    section h1, section h2 {
+      color: #1e3d59;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    
+    }
+
+     
+    section p {
+      font-size: 1rem;
+      background: #f1f1f1;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    section p b {
+      color: #1e3d59;
+    }
+
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #1e3d59;
+      color: white;
+      margin-top: 2rem;
+    }
+    .main-cont {
+     display: flex;
+    flex-wrap: wrap; 
+     gap: 30px; 
+     margin: 40px 0px 20px 120px;    
+}
+    .box{
+        width: 500px;
+        height: 650px;
+        background-color: wheat;
+        padding:25px 10px 0px 40px;
+        border-radius: 10%;
+    }
+   .pg-2{ 
+    width: 400px;
+    height: 380px;
+    margin-top: 1em;
+   }
+   .feature{
+    font-size: smaller;
+   }
+h2{
+    text-align: center;
+}
+
+.contact-body{
+  width: 470px;
+}
+.contact-div {
+background: #fff;
+border: 2px solid #ccc;
+border-radius: 12px;
+padding: 30px;
+width: 400px;
+text-align: center;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.contact-div h2 {
+margin-top: 0;
+margin-bottom: 20px;
+}
+.contact-div p {
+margin: 10px 0;
+font-size: 16px;
+}
+.social-links {
+margin-top: 20px;
+display: flex;
+justify-content: center;
+gap: 15px;
+}
+.social-links a {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 40px;
+height: 40px;
+border-radius: 50%;
+background: #eee;
+text-decoration: none;
+color: #333;
+font-size: 20px;
+}
+.valid-form{
+
+padding: 60px;
+
+}
+.form-block{
+  padding: 60px;
+  margin-left: -240px;
+  margin-right: 140px;
+}
+.aval{
+  padding: 5px;
+  background-color: lightcyan;
+  border-radius: 10%;
+  color: black;
+  margin: 4px;
+}
+
+.body-chat {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chatbox {
+  width: 320px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-header {
+  background: #0078d7;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 18px;
+}
+
+.chat-log {
+  flex: 1;
+  padding: 100px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.chat-log p {
+  margin: 5px 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  max-width: 80%;
+}
+.chat-log p.user {
+  background: #e1ffc7;
+  align-self: flex-end;
+}
+
+.chat-log p.bot {
+  background: #f1f1f1;
+  align-self: flex-start;
+}
+
+.chat-input {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.chat-input button {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.chat-input button:hover {
+  background: #005fa3;
+}
+
+.overall{
+  display: flex;
+}
+
+.body-form {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
